@@ -3,7 +3,8 @@
 -------------------- */
 
 :root {
-  --theme-color: #00a0a0;
+  --theme-color: rgb(143, 135, 122);
+  /* --theme-color: #00a0a0; */
 }
 
 * {
@@ -16,6 +17,7 @@ html, body {
 }
 
 body {
+  background-color:rgb(228, 211, 185);
   margin: 0;
   padding: 30px;
   color: #333;
@@ -24,10 +26,18 @@ body {
 /* --------------------
         見出し
 -------------------- */
+h1 {
+  color: #020201;
+  border-bottom: dashed 0.1em;
+}
 
-h1, h2, h3 {
+h2, h3 {
   color: var(--theme-color);
   border-bottom: dashed 0.1em var(--theme-color);
+}
+
+h4 {
+  color:#5c5f5f;
 }
 
 /* --------------------
@@ -35,9 +45,10 @@ h1, h2, h3 {
 -------------------- */
 
 a {
-  color: var(--theme-color);
+  color: #227ed4;
   text-decoration: none;
 }
+
 
 /* --------------------
         リスト
